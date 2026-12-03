@@ -228,7 +228,7 @@ class JarvisMobile {
         messageDiv.innerHTML = `
             <div class="avatar">ℹ️</div>
             <div class="message-content">
-                <p style="font-style: italic; color: rgba(255,255,255,0.7);">${this.escapeHtml(text)}</p>
+                <p style="font-style: italic; color: #9aa3b5;">${this.escapeHtml(text)}</p>
             </div>
         `;
         this.chatContainer.appendChild(messageDiv);

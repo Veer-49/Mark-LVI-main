@@ -92,8 +92,8 @@ If these endpoints don't exist, you may need to add them to JARVIS's dashboard s
 
 ### Change Colors
 Edit `style.css` to customize the theme:
-- Primary color: `#00d2ff` and `#3a7bd5`
-- Background: `#1a1a2e` and `#16213e`
+- Primary color: `#6366f1` and `#818cf8`
+- Background: `#07090f`
 
 ### Change Server URL
 Edit the default in `app.js`:

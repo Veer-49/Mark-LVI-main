@@ -4,8 +4,8 @@
   "description": "Mobile remote control for JARVIS AI Assistant",
   "start_url": "./index.html",
   "display": "standalone",
-  "background_color": "#07090f",
-  "theme_color": "#07090f",
+  "background_color": "#04060a",
+  "theme_color": "#04060a",
   "orientation": "portrait",
   "icons": [
     {

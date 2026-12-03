@@ -1,0 +1,26 @@
+{
+  "name": "mark-lvi",
+  "version": "1.0.0",
+  "description": "JARVIS personal AI assistant",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Veer-49/Mark-LVI-main.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/Veer-49/Mark-LVI-main/issues"
+  },
+  "homepage": "https://github.com/Veer-49/Mark-LVI-main#readme",
+  "dependencies": {
+    "@capacitor/cli": "^8.6.3",
+    "@capacitor/core": "^9.0.0",
+    "@capacitor/ios": "^9.0.0"
+  }
+}

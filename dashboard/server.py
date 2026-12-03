@@ -876,12 +876,12 @@ class DashboardServer:
                 return HTMLResponse("""<!DOCTYPE html>
 <html><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width">
 <style>
-  body{background:#07090f;color:#e4e8f2;font-family:sans-serif;
+  body{background:#04060a;color:#d2f6ff;font-family:'Courier New',monospace;
        display:flex;align-items:center;justify-content:center;height:100vh;margin:0;text-align:center}
-  h2{color:#f87171;margin-bottom:12px}p{color:#7c8699;font-size:14px}
+  h2{color:#ff2e4d;margin-bottom:12px;letter-spacing:3px}p{color:#4d8a9a;font-size:14px}
 </style></head>
-<body><div><h2>Link Expired</h2>
-<p>Press <strong style="color:#e4e8f2">Remote Control</strong> in JARVIS to get a new QR code.</p>
+<body><div><h2>LINK EXPIRED</h2>
+<p>Press <strong style="color:#00e5ff">REMOTE CONTROL</strong> in JARVIS to get a new QR code.</p>
 </div></body></html>""")
 
             del self._pending_keys[key]
@@ -901,9 +901,9 @@ class DashboardServer:
             return HTMLResponse(f"""<!DOCTYPE html>
 <html><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width">
 <style>
-  body{{background:#07090f;color:#e4e8f2;font-family:sans-serif;
+  body{{background:#04060a;color:#d2f6ff;font-family:'Courier New',monospace;
        display:flex;align-items:center;justify-content:center;height:100vh;margin:0;text-align:center}}
-  p{{color:#7c8699;font-size:14px}}
+  p{{color:#4d8a9a;font-size:14px;letter-spacing:2px}}
 </style></head>
 <body>
 <script>
